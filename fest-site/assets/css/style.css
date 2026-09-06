@@ -868,6 +868,22 @@ button.ccard{cursor:pointer;width:100%;text-align:left;font-family:var(--f-body)
 .soon__box h2{margin:.9rem 0 .7rem}
 .soon__box .lede{margin-inline:auto;max-width:40ch}
 .soon__box .btn{margin-top:1.5rem}
+
+/* Published event schedule */
+.schedule-days{display:grid;gap:1.25rem}
+.schedule-day{border:1px solid var(--line);background:#fff;border-radius:var(--r-md);overflow:hidden}
+.schedule-day__head{display:flex;align-items:center;gap:1rem;padding:1.15rem 1.25rem;background:var(--ink);color:#fff}
+.schedule-day__head h3{margin:0;font:700 1.1rem var(--f-display)}
+.schedule-day__number{color:var(--sun);font:700 1.35rem var(--f-display)}
+.schedule-events{display:grid}
+.schedule-event{display:grid;grid-template-columns:minmax(9.5rem,13rem) 1fr;gap:1rem;padding:1rem 1.25rem;border-top:1px solid var(--line);align-items:start}
+.schedule-event time{font:700 .78rem var(--f-display);color:var(--pink);letter-spacing:.02em}
+.schedule-event h4{margin:0 0 .25rem;font:700 1rem var(--f-display);color:var(--ink)}
+.schedule-event p{margin:0;color:var(--muted);font-size:.88rem}
+.schedule-notes{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:1.5rem;padding:1.25rem;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius)}
+.schedule-notes ul{margin:.75rem 0 0;padding-left:1.1rem;color:var(--muted);font-size:.9rem;line-height:1.7}
+.schedule-notes strong{color:var(--ink)}
+@media (max-width:600px){.schedule-event{grid-template-columns:1fr;gap:.35rem}.schedule-notes{grid-template-columns:1fr}}
 .soon__dots{display:flex;justify-content:center;gap:.45rem;margin-top:1.35rem}
 .soon__dots i{width:7px;height:7px;border-radius:50%;background:var(--pink);animation:dotBounce 1.4s var(--ease) infinite}
 .soon__dots i:nth-child(2){animation-delay:.15s;background:var(--coral)}
